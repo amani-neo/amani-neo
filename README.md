@@ -1,7 +1,7 @@
 
 ### Hi there, I'm [Your Name] 👋
 
-I'm a Computer Science student passionate about **embedded systems, IoT, robotics, and web development**. I love bridging hardware and software—building everything from microcontroller prototypes to clean web apps.
+I'm a Computer Science student passionate about **embedded systems, IoT, robotics and web development**. I love bridging hardware and software—building everything from microcontroller prototypes to clean web apps.
 
 ---
 
@@ -33,8 +33,8 @@ An embedded safety prototype built and simulated on Wokwi to detect hazardous ga
 - Contributing to open-source tools and taking on small freelance web gigs
 
 ---
-
 ### 📫 Connect With Me
-- **Instagram:** [@kenga_dev](https://instagram.com/kenga_dev)
-- **X (Twitter):** [@your_handle](https://x.com/your_handle)
-- **Email:** your.email@example.com
+- **GitHub:** [@amani-neo](https://github.com/amani-neo)
+- **Instagram:** [@kenga_dev](https://www.instagram.com/kenga_dev/)
+- **X (Twitter):** [@kenga_dev](https://x.com/kenga_dev)
+- **Email:** [neoxkenga@gmail.com](mailto:neoxkenga@gmail.com)
